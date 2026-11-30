@@ -6,7 +6,7 @@
 
 body {
     margin: 0;
-    color: #fff;
+    color: rgb(255, 255, 255);
     background-color: rgb(0, 128, 128);
 }
 
@@ -16,9 +16,9 @@ body {
     top: 8px;
     left: 8px;
     padding: 12px 16px;
-    color: #000;
-    background: #fff;
-    border: 2px solid #000;
+    color: rgb(0, 0, 0);
+    background: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 0, 0);
     border-radius: 8px;
     transform: translateY(calc(-100% - 16px));
 }
@@ -32,7 +32,7 @@ body {
     width: fit-content;
     margin: 0 auto;
     padding: 2.5px;
-    color: #000;
+    color: rgb(0, 0, 0);
     border-radius: 10px;
     background-color: rgb(139, 139, 139);
     border-left: 3px solid rgb(46, 46, 46);
@@ -44,7 +44,7 @@ body {
 }
 
 .basicButton:focus-visible {
-    outline: 3px solid #fff;
+    outline: 3px solid rgb(255, 255, 255);
     outline-offset: 3px;
 }
 
@@ -74,7 +74,7 @@ button:not(.basicButton) {
 }
 
 .site-navbar {
-    color: #000;
+    color: rgb(0, 0, 0);
     background: rgb(139, 139, 139);
     border-left: 3px solid rgb(46, 46, 46);
     border-bottom: 3px solid rgb(46, 46, 46);
@@ -84,7 +84,7 @@ button:not(.basicButton) {
 
 .site-navbar .navbar-brand,
 .site-navbar .nav-link {
-    color: #000;
+    color: rgb(0, 0, 0);
 }
 
 .site-navbar .navbar-brand {
@@ -101,7 +101,7 @@ button:not(.basicButton) {
 }
 
 .site-nav-drawer {
-    color: #000;
+    color: rgb(0, 0, 0);
     background: rgb(139, 139, 139);
     border-color: rgb(46, 46, 46);
 }
@@ -128,7 +128,7 @@ button:not(.basicButton) {
     width: min(calc(100% - 32px), 1000px);
     margin: 32px auto 20px;
     padding: clamp(32px, 8vw, 80px) clamp(20px, 7vw, 72px);
-    color: #000;
+    color: rgb(0, 0, 0);
     text-align: center;
     background: rgb(139, 139, 139);
     border-left: 3px solid rgb(46, 46, 46);
@@ -172,7 +172,7 @@ button:not(.basicButton) {
     gap: 20px;
     align-items: start;
     padding: 24px;
-    color: #000;
+    color: rgb(0, 0, 0);
     background: rgb(139, 139, 139);
     border-left: 3px solid rgb(46, 46, 46);
     border-bottom: 3px solid rgb(46, 46, 46);
@@ -185,7 +185,7 @@ button:not(.basicButton) {
     height: 44px;
     display: grid;
     place-items: center;
-    color: #fff;
+    color: rgb(255, 255, 255);
     background: rgb(46, 46, 46);
     border-radius: 50%;
     font-weight: 800;
