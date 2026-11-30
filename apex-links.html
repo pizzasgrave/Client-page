@@ -1,34 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
-<
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APEX info</title>
+    <meta name="description" content="apex resource links.">
+    <title>apex resource links</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <p>This is the APEX links page.</p>
-      <div class="container">
-        <div class="row">
-            <div class="col-md-6">
-                <h2>APEX Resources</h2>
-                <ul>
-                    <li><a href="https://www.apexlearningvs.com/">APEX site</a></li>
-                    <li><a href="https://www.apexlearningvs.com/contact">APEX contact</a></li>
-                </ul>
+    <a class="skip-link" href="#main">skip to content</a>
+    <header class="site-header">
+        <nav class="navbar bg-1 fg-2 site-navbar" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">apex resource page</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end site-nav-drawer" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="drawer-header">
+                        <h2 class="drawer-title" id="navbarDrawerLabel">menu</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <ul class="navbar-nav me-auto mb-2 md:mb-0">
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="apex-info.html">info about apex</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="apex-links.html" aria-current="page">more links</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="index.html">home</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
             </div>
-            <div class="col-md-6">
-                <h2>more links</h2>
-                <ul>
-                    <li><a href="https://www.apexlearningvs.com/catalog">catalog</a></li>
-                    <li><a href="#">blank</a></li>
-                    <li><a href="#">blank</a></li>
-                </ul>
-            </div>
-        </div>
+        </nav>
+    </header>
 
- <a class="basicButton return-link" href="index.html">return home</a>   
+    <main id="main">
+        <section class="links-panel" aria-labelledby="links-title">
+            <h1 id="links-title">apex resources</h1>
+            <div class="link-columns">
+                <div>
+                    <h2>official apex</h2>
+                    <ul class="resource-list">
+                        <li><a class="basicButton resource-link" href="https://www.apexlearningvs.com/">apex site</a></li>
+                        <li><a class="basicButton resource-link" href="https://www.apexlearningvs.com/contact">apex contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>course resources</h2>
+                    <ul class="resource-list">
+                        <li><a class="basicButton resource-link" href="https://www.apexlearningvs.com/catalog">catalog</a></li>
+                        <li><a class="basicButton resource-link" href="#">blank</a></li>
+                        <li><a class="basicButton resource-link" href="#">blank</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <a class="basicButton return-link" href="index.html">return home</a>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <script type="module">
+        const navbarToggler = document.querySelector('[aria-controls="navbarDrawer"]');
+        const navbarDrawer = document.querySelector("#navbarDrawer");
+
+        navbarDrawer.addEventListener("shown.bs.drawer", () => {
+            navbarToggler.setAttribute("aria-expanded", "true");
+        });
+        navbarDrawer.addEventListener("hidden.bs.drawer", () => {
+            navbarToggler.setAttribute("aria-expanded", "false");
+        });
+    </script>
 </body>
 </html>
