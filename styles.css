@@ -124,7 +124,7 @@ button:not(.basicButton) {
     text-align: center;
 }
 
-.info-hero {
+.info-main {
     width: min(calc(100% - 32px), 1000px);
     margin: 32px auto 20px;
     padding: clamp(32px, 8vw, 80px) clamp(20px, 7vw, 72px);
@@ -137,7 +137,7 @@ button:not(.basicButton) {
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
 }
 
-.info-hero h1 {
+.info-main h1 {
     margin: 4px 0 16px;
     font-size: clamp(36px, 8vw, 88px);
     line-height: 0.95;
@@ -151,7 +151,7 @@ button:not(.basicButton) {
     letter-spacing: 0.14em;
 }
 
-.hero-copy {
+.main-copy {
     max-width: 672px;
     margin: 0 auto;
     font-size: clamp(16px, 2.5vw, 20px);
