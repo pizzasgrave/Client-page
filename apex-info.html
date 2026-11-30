@@ -3,11 +3,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>APEX info</title>
+    <meta name="description" content="apex program guidelines for course selection, testing, enrollment, and student expectations.">
+    <title>apex program guidelines</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <p>This is the APEX info page.</p>
+    <a class="skip-link" href="#main">skip to content</a>
+    <header class="site-header">
+        <nav class="navbar bg-1 fg-2 site-navbar" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">apex resource page</a>
+                <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+                <dialog class="drawer drawer-end site-nav-drawer" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                    <div class="drawer-header">
+                        <h2 class="drawer-title" id="navbarDrawerLabel">menu</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <ul class="navbar-nav me-auto mb-2 md:mb-0">
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="apex-info.html" aria-current="page">info about apex</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="apex-links.html">more links</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link basicButton site-nav-link" href="index.html">home</a>
+                            </li>
+                        </ul>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="info-hero" aria-labelledby="page-title">
+            <p class="eyebrow">program standards</p>
+            <h1 id="page-title">apex program integrity</h1>
+            <p class="hero-copy">to protect student success and the value of every credit, the following guidelines should be used by staff, students, and counselors.</p>
+        </section>
+
+        <section class="guidelines" aria-label="apex program guidelines">
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">01</span>
+                <div>
+                    <h2>course selection</h2>
+                    <p>offered courses should be restricted to core subjects or ap courses. non-core descriptive courses should not be offered during the school year, except for sped students with pre-approved waivers.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">02</span>
+                <div>
+                    <h2>proctoring</h2>
+                    <p>all end-of-unit tests and end-of-course exams must be strictly proctored by teachers in a secure learning environment.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">03</span>
+                <div>
+                    <h2>standardization</h2>
+                    <p>all courses should use identical templates and naming conventions established by school or district coordinators to prevent confusion and course duplication.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">04</span>
+                <div>
+                    <h2>student expectations</h2>
+                    <p>enrollment rules must be clearly reviewed with students to correct common misconceptions about who should take apex courses and why.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">05</span>
+                <div>
+                    <h2>purpose</h2>
+                    <p>apex should be used strictly for credit recovery when a student has not earned a passing grade, as determined by their counselor.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">06</span>
+                <div>
+                    <h2>counselor approval</h2>
+                    <p>no student should be enrolled in an apex course without express counselor permission reflected in the student's official class schedule.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">07</span>
+                <div>
+                    <h2>device policy</h2>
+                    <p>personal cell phones should not be used during apex class time.</p>
+                </div>
+            </article>
+
+            <article class="guideline-card">
+                <span class="guideline-number" aria-hidden="true">08</span>
+                <div>
+                    <h2>pacing</h2>
+                    <p>students must spend adequate time on study materials before attempting a quiz so they have mastered the knowledge needed to pass.</p>
+                </div>
+            </article>
+        </section>
+
+        <a class="basicButton return-link" href="index.html">return home</a>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+    <script type="module">
+        const navbarToggler = document.querySelector('[aria-controls="navbarDrawer"]');
+        const navbarDrawer = document.querySelector("#navbarDrawer");
+
+        navbarDrawer.addEventListener("shown.bs.drawer", () => {
+            navbarToggler.setAttribute("aria-expanded", "true");
+        });
+        navbarDrawer.addEventListener("hidden.bs.drawer", () => {
+            navbarToggler.setAttribute("aria-expanded", "false");
+        });
+    </script>
 </body>
 </html>
