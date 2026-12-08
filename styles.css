@@ -8,6 +8,7 @@ body {
     margin: 0;
     color: rgb(255, 255, 255);
     background-color: rgb(0, 128, 128);
+    line-height: 1.55;
 }
 
 .skip-link {
@@ -125,7 +126,7 @@ button:not(.basicButton) {
 }
 
 .info-main {
-    width: min(calc(100% - 32px), 1000px);
+    width: 600px;
     margin: 32px auto 20px;
     padding: clamp(32px, 8vw, 80px) clamp(20px, 7vw, 72px);
     color: rgb(0, 0, 0);
@@ -152,7 +153,7 @@ button:not(.basicButton) {
 }
 
 .main-copy {
-    max-width: 672px;
+    max-width: 600px;
     margin: 0 auto;
     font-size: clamp(16px, 2.5vw, 20px);
 }
@@ -241,6 +242,12 @@ button:not(.basicButton) {
     margin: 0;
     padding: 0;
     list-style: none;
+}
+
+.lineSpacing {
+    line-height: 1.55;
+    padding: 90px 0 0;
+    border-top: 3px solid rgb(0, 240, 72);
 }
 
 .resource-link {
